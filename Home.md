@@ -27,7 +27,7 @@ But you can disable LDAC. (see https://github.com/EHfive/pulseaudio-modules-bt#c
 
 
 ### Bitrate of LDAC 
-|LDAC encode quality ⬇ \| Input PCM frenquency ➡|48khz, 96khz|44.1khz, 88.2khz|
+|LDAC encode quality ⬇ \| Input PCM frequency ➡|48khz, 96khz|44.1khz, 88.2khz|
 |---|---|---|
 |High Quality|990kbps|909kbps|
 |Standard Quality|660kbps|606kbps|
