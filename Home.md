@@ -8,12 +8,12 @@ Don't forget to run `pulseaudio -k` . Make sure your headphone/speaker have supp
 
 if LDAC loaded, you can see
 
-	N: [bluetooth][module-bluez5-device.c:795 ldac_process_render()] Using LDAC encoder version: 20002
+	N: [bluetooth][module-bluez5-device.c:795 ldac_process_render()] Using LDAC encoder version: 2.00.02
 
 and log of bitrate printed once per minute
     
 
-	D: [bluetooth][module-bluez5-device.c:2026 thread_func()] LDAC Transport:: Average Speed: 990.00Kbps, Speed(60 sec): 990.00Kbps/s (as LDAC HQ); QualityModeId: 0
+	D: [bluetooth][module-bluez5-device.c:2026 thread_func()] LDAC Transmission:: Average Speed: 990.00Kbps, Speed(60 sec): 990.00Kbps/s; QualityModeId: 0
 
 if SBC loaded, you can see
 
