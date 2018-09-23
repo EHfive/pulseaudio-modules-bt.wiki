@@ -40,4 +40,8 @@ LDAC Adaptive Bit Rate (ABR) mode detect the transmission quality and choosing L
 ### Are there any plans to upstream this into Pulseaudio?
 Sure，but i will wait Pali Rohár who at work on adding APTX support for Pulseaudio. You can check it at pulseaudio-discuss maillist . I will not join discussion about LDAC before they have a final solution about how multiply codec in pulseaudio mixed up. And my poor English is also a barrier.
 
-
+## Recommand settings of /etc/pulse/daemon.conf for LDAC
+```ini
+default-sample-format =  float32le
+default-sample-rate = 48000
+```
