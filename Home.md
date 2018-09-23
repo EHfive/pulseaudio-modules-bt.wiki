@@ -42,6 +42,5 @@ Sure，but i will wait Pali Rohár who at work on adding APTX support for Pulsea
 
 ## Recommand settings of /etc/pulse/daemon.conf for LDAC
 ```ini
-default-sample-format =  float32le
 default-sample-rate = 48000
 ```
