@@ -21,7 +21,7 @@ if SBC loaded, you can see
 
 
 ### Can I choose codec ?
-No, A2DP codec is chosen by bluez. But the order of codecs is declared in this module, it is arranged by quality of codec(LDAC > APTX HD > APTX > AAC > SBC). Now it only have SBC,LDAC support.
+No, A2DP codec is chosen by bluez. Though the order of codecs is declared in this module, it is arranged by quality of codec(LDAC > APTX HD > APTX > AAC > SBC). Now it only have SBC,LDAC support.
 
 But you can disable LDAC. (see https://github.com/EHfive/pulseaudio-modules-bt#config)
 
@@ -38,9 +38,4 @@ But you can disable LDAC. (see https://github.com/EHfive/pulseaudio-modules-bt#c
 LDAC Adaptive Bit Rate (ABR) mode detect the transmission quality and choosing LDAC encode quality as higher as possible.
 
 ### Are there any plans to upstream this into Pulseaudio?
-Sure，but i will wait Pali Rohár who at work on adding APTX support for Pulseaudio. You can check it at pulseaudio-discuss maillist . I will not join discussion about LDAC before they have a final solution about how multiply codec in pulseaudio mixed up. And my poor English is also a barrier.
-
-## Recommand settings of /etc/pulse/daemon.conf for LDAC
-```ini
-default-sample-rate = 48000
-```
+Sure，but I will wait Pali Rohár who at work on adding APTX support for Pulseaudio. You can check it at pulseaudio-discuss maillist . I will not join discussion about LDAC before they have a final solution about how multiply codec in pulseaudio mixed up. And my poor English is also a barrier.
