@@ -23,8 +23,6 @@ if SBC loaded, you can see
 ### Can I choose codec ?
 No, A2DP codec is chosen by bluez. Though the order of codecs is declared in this module, it is arranged by quality of codec(LDAC > APTX HD > APTX > AAC > SBC). Now it only have SBC,LDAC support.
 
-But you can disable LDAC. (see https://github.com/EHfive/pulseaudio-modules-bt#config)
-
 
 ### Bitrate of LDAC 
 |abrQualityModeID|LDAC encode quality ⬇ \| Input PCM frequency ➡|48khz, 96khz|44.1khz, 88.2khz|
