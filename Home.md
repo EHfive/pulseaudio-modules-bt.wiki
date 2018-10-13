@@ -21,7 +21,7 @@ if SBC loaded, you can see
 
 
 ### Can I choose codec ?
-No, A2DP codec is chosen by bluez. Though the order of codecs is declared in this module, it is arranged by quality of codec(LDAC > APTX HD > APTX > AAC > SBC). Now it only have SBC,LDAC support.
+No, A2DP codec is chosen by bluez. Though the order of codecs is declared in this module, it is arranged by quality of codec(LDAC > APTX HD > APTX > SBC). It means if your device support APTX,LDAC,SBC, bluez will choose LDAC codec as primary codec.
 
 
 ### Bitrate of LDAC 
