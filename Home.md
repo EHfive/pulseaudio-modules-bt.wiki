@@ -1,23 +1,33 @@
 ## Q & A
-### How can I know is LDAC loaded ?
-Just check your log (systemlog or journald) and search "LDAC" or "SBC"
+### Which codec am I using?
+Run 
+`pactl list sinks | grep -e bluez -e a2dp_codec` or 
+`pactl list sources | grep -e bluez -e a2dp_codec` , 
+you would see property "a2dp_codec".
 
-You can enable debug log by edit /etc/pulse/daemon.conf and set "log-level = 4"
+WH-1000XM2 with LDAC
+```
+        Name: bluez_sink.70_26_05_00_00_00.a2dp_sink
+        Driver: module-bluez5-device.c
+        Monitor Source: bluez_sink.70_26_05_00_00_00.a2dp_sink.monitor
+                device.api = "bluez"
+                bluez.path = "/org/bluez/hci0/dev_70_26_05_00_00_00"
+                bluez.class = "0x240404"
+                bluez.alias = "WH-1000XM2"
+                bluetooth.a2dp_codec = "LDAC"
+```
 
-Don't forget to run `pulseaudio -k` . Make sure your headphone/speaker have support of LDAC .
-
-if LDAC loaded, you can see
-
-	N: [bluetooth][module-bluez5-device.c:795 ldac_process_render()] Using LDAC encoder version: 2.00.02
-
-and log of bitrate printed once per minute (before git tag legacy)
-    
-
-	D: [bluetooth][module-bluez5-device.c:2026 thread_func()] LDAC Transmission:: Average Speed: 990.00Kbps, Speed(60 sec): 990.00Kbps/s; QualityModeId: 0
-
-if SBC loaded, you can see
-
-	D: [bluetooth][module-bluez5-device.c:551 a2dp_process_render()] Using SBC encoder implementation: MMX
+Oneplus with aptx HD
+```
+        Name: bluez_source.C0_EE_FB_47_8A_E0.a2dp_source
+        Driver: module-bluez5-device.c
+                device.api = "bluez"
+                bluez.path = "/org/bluez/hci0/dev_C0_EE_FB_00_00_00"
+                bluez.class = "0x7a020c"
+                bluez.alias = "OnePlus 2"
+                bluetooth.a2dp_codec = "APTX_HD"
+```
+(may need to play something to show "a2dp_codec" up)
 
 
 ### Can I choose codec ?
