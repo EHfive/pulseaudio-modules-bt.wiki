@@ -19,7 +19,7 @@ WH-1000XM2 with LDAC
 
 Oneplus with aptx HD
 ```
-        Name: bluez_source.C0_EE_FB_47_8A_E0.a2dp_source
+        Name: bluez_source.C0_EE_FB_00_00_00.a2dp_source
         Driver: module-bluez5-device.c
                 device.api = "bluez"
                 bluez.path = "/org/bluez/hci0/dev_C0_EE_FB_00_00_00"
