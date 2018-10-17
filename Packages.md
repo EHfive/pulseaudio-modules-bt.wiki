@@ -1,0 +1,10 @@
+## AUR
+ [pulseaudio-modules-bt-git](https://aur.archlinux.org/packages/pulseaudio-modules-bt-git/) <sup>AUR</sup>
+
+
+## Ubuntu 18.04, 18.08
+```
+sudo add-apt-repository ppa:eh5/pulseaudio-a2dp
+sudo apt-get update
+sudo apt-get install libavcodec libavutil libldac pulseaudio-module-bluetooth
+```
