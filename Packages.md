@@ -1,6 +1,7 @@
 ## AUR
- [pulseaudio-modules-bt-git](https://aur.archlinux.org/packages/pulseaudio-modules-bt-git/) <sup>AUR</sup>
+ [libldac](https://aur.archlinux.org/packages/libldac/)<sup>AUR</sup>
 
+ [pulseaudio-modules-bt-git](https://aur.archlinux.org/packages/pulseaudio-modules-bt-git/)<sup>AUR</sup>
 
 ## Ubuntu 18.04, 18.10
 ```
