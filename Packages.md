@@ -8,5 +8,5 @@ https://launchpad.net/~eh5/+archive/ubuntu/pulseaudio-a2dp
 ```
 sudo add-apt-repository ppa:eh5/pulseaudio-a2dp
 sudo apt-get update
-sudo apt-get install libavcodec58 libavutil56 libldac pulseaudio-module-bluetooth
+sudo apt-get install libavcodec-dev libldac pulseaudio-module-bluetooth
 ```
