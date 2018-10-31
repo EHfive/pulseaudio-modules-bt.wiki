@@ -47,7 +47,7 @@ LDAC Adaptive Bit Rate (ABR) mode detect the transmission quality and choosing L
 
 ### Are there any plans to upstream this into Pulseaudio?
 
-There still have several works to do. I will post all patches to PA after that. 
+There still have several works to do. I will post all changes to PA after that. 
 
 Legacy:
 Sure，but I will wait Pali Rohár who at work on adding APTX support for Pulseaudio. You can check it at pulseaudio-discuss maillist . I will not join discussion about LDAC before they have a final solution about how multiply codec in pulseaudio mixed up. And my poor English is also a barrier.
