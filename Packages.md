@@ -1,5 +1,5 @@
 ## AUR
- [libldac](https://aur.archlinux.org/packages/libldac/)<sup>AUR</sup>
+ [libldac](https://aur.archlinux.org/packages/libldac/)<sup>AUR</sup>  [libldac-git](https://aur.archlinux.org/packages/libldac-git/)<sup>AUR</sup>
 
  [pulseaudio-modules-bt-git](https://aur.archlinux.org/packages/pulseaudio-modules-bt-git/)<sup>AUR</sup>
 
