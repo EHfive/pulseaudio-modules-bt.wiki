@@ -1,4 +1,11 @@
 ## Q & A
+
+***Attention:*** 
+
+LDAC only works when you sending audio from PulseAudio (PA play as source, your Headphone/Speaker play as sink).
+
+Cause we don't have a LDAC decoder library.
+
 ### Which codec am I using?
 Run 
 `pactl list sinks | grep -e bluez -e a2dp_codec` or 
