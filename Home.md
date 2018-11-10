@@ -35,7 +35,7 @@ No, A2DP codec is chosen by bluez. Though the order of codecs is declared in thi
 
 
 ### Bitrate of LDAC 
-|abrQualityModeID|LDAC encode quality ⬇ \| Input PCM frequency ➡|48khz, 96khz|44.1khz, 88.2khz|
+|abrQualityModeID|LDAC encoding quality ⬇ \| Input PCM frequency ➡|48khz, 96khz|44.1khz, 88.2khz|
 |---:|---|---|---|
 |0|High Quality|990kbps|909kbps|
 |1|Standard Quality|660kbps|606kbps|
