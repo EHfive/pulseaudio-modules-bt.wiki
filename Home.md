@@ -27,7 +27,7 @@ Oneplus with aptx HD
                 bluez.alias = "OnePlus 2"
                 bluetooth.a2dp_codec = "APTX_HD"
 ```
-(may need to play something to show "a2dp_codec" up)
+(may need to play something to show "a2dp_codec" up from your phone/BT player)
 
 
 ### Can I choose codec ?
