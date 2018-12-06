@@ -16,8 +16,8 @@ https://nixos.wiki/wiki/Bluetooth#Enabling_extra_codecs
 
 https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/audio/pulseaudio-modules-bt ( [by adisbladis](https://github.com/EHfive/pulseaudio-modules-bt/issues/3#issuecomment-421677523) )
 
-## COPR
+## Fedora COPR
 
-**aptx, aptx HD**
+**aptX, aptX HD**
 
 https://copr.fedorainfracloud.org/coprs/gombosg/pulseaudio-modules-bt-aptx/ ( [by gombosg](https://github.com/EHfive/pulseaudio-modules-bt/issues/20#issue-388240943) )
