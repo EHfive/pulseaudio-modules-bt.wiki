@@ -53,7 +53,10 @@ No, A2DP codec is chosen by bluez. Though the order of codecs is declared in thi
 LDAC Adaptive Bit Rate (ABR) mode detect the transmission quality and choosing LDAC encode quality as higher as possible.
 
 ### Are there any plans to upstream this into Pulseaudio?
+Updated: 
+Check [#1](https://github.com/EHfive/pulseaudio-modules-bt/issues/1#issuecomment-446947961)
 
+------
 There still have several works to do. I will post all changes to PA after that. 
 
 Legacy:
