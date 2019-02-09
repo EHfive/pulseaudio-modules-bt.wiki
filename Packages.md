@@ -6,7 +6,7 @@
 ### archlinuxcn repo
 https://wiki.archlinux.org/index.php/unofficial_user_repositories#archlinuxcn
 ```
-sudo pacman -S pulseaudio-modules-bt-git libldac
+sudo pacman -Sy pulseaudio-modules-bt-git libldac
 ```
 ## Ubuntu 18.04, 18.10
 https://launchpad.net/~eh5/+archive/ubuntu/pulseaudio-a2dp
