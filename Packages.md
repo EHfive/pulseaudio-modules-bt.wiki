@@ -1,8 +1,13 @@
-## AUR
+## Arch Linux
+### AUR
  [libldac](https://aur.archlinux.org/packages/libldac/)<sup>AUR</sup>  [libldac-git](https://aur.archlinux.org/packages/libldac-git/)<sup>AUR</sup>
 
  [pulseaudio-modules-bt-git](https://aur.archlinux.org/packages/pulseaudio-modules-bt-git/)<sup>AUR</sup>
-
+### archlinuxcn repo
+https://wiki.archlinux.org/index.php/unofficial_user_repositories#archlinuxcn
+```
+sudo pacman -S pulseaudio-modules-bt-git libldac
+```
 ## Ubuntu 18.04, 18.10
 https://launchpad.net/~eh5/+archive/ubuntu/pulseaudio-a2dp
 ```
