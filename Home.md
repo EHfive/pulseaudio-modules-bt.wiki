@@ -9,7 +9,7 @@ Cause we don't have a LDAC decoder library.
 ### Which codec am I using?
 **Update on Fri, 15 Feb 2019 21:47:08 +0800 :**
 
-Simply check your profile selecting menu.
+Simply check your pulseaudio profiles selecting menu.
 
 Run 
 `pactl list sinks | grep -e bluez -e a2dp_codec` or 
@@ -21,7 +21,7 @@ Run
 Yes.
 1. Build&Install the latest pulseaudio-modules-bt from git.
 2. Build&Install the latest bluez from git.
-3. Edit bluetooth.service, append `-E` to `/usr/lib/bluetoothd`
+3. Edit `bluetooth.service`, append `-E` to `/usr/lib/bluetoothd`
 ```ini
 # /usr/lib/systemd/system/bluetooth.service
 [Unit]
