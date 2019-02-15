@@ -7,38 +7,17 @@ LDAC only works when you sending audio from PulseAudio (PA play as source, your 
 Cause we don't have a LDAC decoder library.
 
 ### Which codec am I using?
+**Update on Fri, 15 Feb 2019 21:47:08 +0800 :**
+
+Simply check your profile selecting menu.
+
 Run 
 `pactl list sinks | grep -e bluez -e a2dp_codec` or 
 `pactl list sources | grep -e bluez -e a2dp_codec` , 
-you would see property "a2dp_codec".
-
-WH-1000XM2 with LDAC
-```
-        Name: bluez_sink.70_26_05_00_00_00.a2dp_sink
-        Driver: module-bluez5-device.c
-        Monitor Source: bluez_sink.70_26_05_00_00_00.a2dp_sink.monitor
-                device.api = "bluez"
-                bluez.path = "/org/bluez/hci0/dev_70_26_05_00_00_00"
-                bluez.class = "0x240404"
-                bluez.alias = "WH-1000XM2"
-                bluetooth.a2dp_codec = "LDAC"
-```
-
-Oneplus with aptx HD
-```
-        Name: bluez_source.C0_EE_FB_00_00_00.a2dp_source
-        Driver: module-bluez5-device.c
-                device.api = "bluez"
-                bluez.path = "/org/bluez/hci0/dev_C0_EE_FB_00_00_00"
-                bluez.class = "0x7a020c"
-                bluez.alias = "OnePlus 2"
-                bluetooth.a2dp_codec = "APTX_HD"
-```
-(may need to play something in your phone/BT player to show "a2dp_codec" up )
-
 
 ### Can I choose codec ?
-**Update on Fri, 15 Feb 2019 21:47:08 +0800**
+**Update on Fri, 15 Feb 2019 21:47:08 +0800 :**
+
 Yes.
 1. Build&Install the latest pulseaudio-modules-bt from git.
 2. Build&Install the latest bluez from git.
