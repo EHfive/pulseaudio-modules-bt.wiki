@@ -38,6 +38,35 @@ Oneplus with aptx HD
 
 
 ### Can I choose codec ?
+**Update on Fri, 15 Feb 2019 21:47:08 +0800**
+Yes.
+1. Build&Install the latest pulseaudio-modules-bt from git.
+2. Build&Install the latest bluez from git.
+3. Edit bluetooth.service, append `-E` to `/usr/lib/bluetoothd`
+```ini
+# /usr/lib/systemd/system/bluetooth.service
+[Unit]
+Description=Bluetooth service
+Documentation=man:bluetoothd(8)
+ConditionPathIsDirectory=/sys/class/bluetooth
+
+[Service]
+Type=dbus
+BusName=org.bluez
+ExecStart=/usr/lib/bluetoothd -E
+NotifyAccess=main
+#WatchdogSec=10
+#Restart=on-failure
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_BIND_SERVICE
+LimitNPROC=1
+ProtectHome=true
+ProtectSystem=full
+
+[Install]
+WantedBy=bluetooth.target
+```
+
+------
 No, A2DP codec is chosen by bluez. Though the order of codecs is declared in this module, it is arranged by quality of codec(LDAC > APTX HD > APTX > SBC). It means if your device support APTX,LDAC,SBC, bluez will choose LDAC codec as primary codec.
 
 
