@@ -45,7 +45,7 @@ ProtectSystem=full
 WantedBy=bluetooth.target
 ```
 4. Restart bluetooth, pulseaudio
-5. Select codec profile in PA device/card profiles menu
+5. Select codec profile in PA device/card profiles menu (Or, use command `pactl set-card-profile`)
 
 ------
 No, A2DP codec is chosen by bluez. Though the order of codecs is declared in this module, it is arranged by quality of codec(LDAC > APTX HD > APTX > SBC). It means if your device support APTX,LDAC,SBC, bluez will choose LDAC codec as primary codec.
