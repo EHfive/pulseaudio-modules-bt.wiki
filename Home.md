@@ -7,7 +7,7 @@ LDAC only works when you sending audio from PulseAudio (PA play as source, your 
 Cause we don't have a LDAC decoder library.
 
 ### Which codec am I using?
-**Update on Fri, 15 Feb 2019 21:47:08 +0800 :**
+**Updated on Fri, 15 Feb 2019 21:47:08 +0800 :**
 
 Simply check your pulseaudio profiles selecting menu.
 
@@ -16,7 +16,7 @@ Run
 `pactl list sources | grep -e bluez -e a2dp_codec` .
 
 ### Can I choose codec ?
-**Update on Fri, 15 Feb 2019 21:47:08 +0800 :**
+**Updated on Fri, 15 Feb 2019 21:47:08 +0800 :**
 
 Yes.
 1. Build&Install the latest pulseaudio-modules-bt from git.
