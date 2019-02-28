@@ -1,8 +1,11 @@
 ## Arch Linux
 ### AUR
- [libldac](https://aur.archlinux.org/packages/libldac/)<sup>AUR</sup>  [libldac-git](https://aur.archlinux.org/packages/libldac-git/)<sup>AUR</sup>
+ [libldac](https://aur.archlinux.org/packages/libldac/)
 
- [pulseaudio-modules-bt-git](https://aur.archlinux.org/packages/pulseaudio-modules-bt-git/)<sup>AUR</sup>
+ [pulseaudio-modules-bt-git](https://aur.archlinux.org/packages/pulseaudio-modules-bt-git/)
+
+ [fdk-aac-free](https://aur.archlinux.org/packages/fdk-aac-free) alternative library for AAC support 
+
 ### archlinuxcn repo
 https://wiki.archlinux.org/index.php/unofficial_user_repositories#archlinuxcn
 ```
