@@ -4,7 +4,7 @@
 
  [pulseaudio-modules-bt-git](https://aur.archlinux.org/packages/pulseaudio-modules-bt-git/)
 
- [fdk-aac-free](https://aur.archlinux.org/packages/fdk-aac-free) alternative library for AAC support 
+ [fdk-aac-free](https://aur.archlinux.org/packages/fdk-aac-free) alternative library for AAC(-LC) support 
 
 ### archlinuxcn repo
 https://wiki.archlinux.org/index.php/unofficial_user_repositories#archlinuxcn
