@@ -26,3 +26,5 @@ https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/audio/pulseaudio-
 
 ## Fedora
 https://github.com/EHfive/pulseaudio-modules-bt/issues/20#issuecomment-461503659 (by @gombosg)
+
+## Gentoo
