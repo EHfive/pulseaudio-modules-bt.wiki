@@ -1,3 +1,5 @@
+**Don't forget to restart pulseaudio after installing**
+
 ## Arch Linux
 ### AUR
  [libldac](https://aur.archlinux.org/packages/libldac/)
