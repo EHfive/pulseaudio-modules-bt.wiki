@@ -29,4 +29,12 @@ https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/audio/pulseaudio-
 ## Fedora
 https://github.com/EHfive/pulseaudio-modules-bt/issues/20#issuecomment-461503659 (by @gombosg)
 
+The RPMFusion build doesn't support the AAC codec due to licensing restrictions. Please build your own if you need AAC support.
+Enable the [RPMFusion](https://rpmfusion.org/Configuration) (free) repository.
+Then install the package and restart Pulseaudio:
+```
+sudo dnf install pulseaudio-module-bluetooth-freeworld --allowerasing
+pulseaudio -k
+``` 
+
 ## Gentoo
