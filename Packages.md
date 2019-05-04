@@ -1,6 +1,6 @@
 **Don't forget to restart pulseaudio after installing.**
 
-If you got some problem when using precompiled or outdated binaries/packages, search exist issues or build binaries/packages from latest sources yourself or contact packagers, before open a new issue here.
+If you got some problems when using precompiled or outdated binaries/packages, search exist issues or build binaries/packages from latest sources yourself or contact packagers, before open a new issue here.
 
 ## Arch
 ### AUR
