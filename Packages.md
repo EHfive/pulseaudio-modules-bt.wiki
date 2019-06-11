@@ -15,12 +15,12 @@ https://wiki.archlinux.org/index.php/unofficial_user_repositories#archlinuxcn
 ```
 sudo pacman -Sy pulseaudio-modules-bt-git libldac
 ```
-## Ubuntu 18.04, 18.10
+## Ubuntu 18.04, 18.10, 19.04
 https://launchpad.net/~eh5/+archive/ubuntu/pulseaudio-a2dp
 ```
 sudo add-apt-repository ppa:eh5/pulseaudio-a2dp
 sudo apt-get update
-sudo apt-get install libavcodec-dev libldac pulseaudio-module-bluetooth
+sudo apt-get install libavcodec libldac pulseaudio-modules-bt
 ```
 
 ## Nix
