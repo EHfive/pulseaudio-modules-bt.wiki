@@ -29,14 +29,26 @@ https://nixos.wiki/wiki/Bluetooth#Enabling_extra_codecs
 https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/audio/pulseaudio-modules-bt ( [by adisbladis](https://github.com/EHfive/pulseaudio-modules-bt/issues/3#issuecomment-421677523) )
 
 ## Fedora
-https://github.com/EHfive/pulseaudio-modules-bt/issues/20#issuecomment-461503659 (by @gombosg)
 
-The RPMFusion build doesn't support the AAC codec due to licensing restrictions. Please build your own if you need AAC support.
+https://github.com/EHfive/pulseaudio-modules-bt/issues/68#issue-476430537
+
+Note: on Fedora 30 and above, the package supports LDAC and AAC (via `fdk-aac-free`). Due to licensing restrictions, it doesn't support `fdk-aac` found in the nonfree RPMFusion repos - you have to create your own build for that.
+
 Enable the [RPMFusion](https://rpmfusion.org/Configuration) (free) repository.
 Then install the package and restart Pulseaudio:
-```
+
+```bash
 sudo dnf install pulseaudio-module-bluetooth-freeworld --allowerasing
+
 pulseaudio -k
 ``` 
+
+On Fedora Silverblue (rpm-ostree):
+
+```bash
+rpm-ostree override remove pulseaudio-module-bluetooth -–install pulseaudio-module-bluetooth-freeworld
+```
+
+By https://github.com/gombosg
 
 ## Gentoo
