@@ -20,7 +20,7 @@ Run
 
 Yes.
 1. Build&Install the latest pulseaudio-modules-bt from git.
-2. Build&Install the latest bluez from git.
+2. Install bluez >= 5.51 / Build&Install the latest bluez from git.
 3. Edit `bluetooth.service`, append `-E` to `/usr/lib/bluetoothd`; Run `systemctl daemon-reload`
 ```ini
 # /usr/lib/systemd/system/bluetooth.service
