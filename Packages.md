@@ -12,6 +12,9 @@ If you got some problems when using precompiled or outdated binaries/packages, s
 
 ### archlinuxcn repo
 https://wiki.archlinux.org/index.php/unofficial_user_repositories#archlinuxcn
+
+https://github.com/archlinuxcn/repo/tree/master/archlinuxcn/pulseaudio-modules-bt-git
+
 ```
 sudo pacman -Sy pulseaudio-modules-bt-git libldac
 ```
