@@ -52,3 +52,5 @@ rpm-ostree override remove pulseaudio-module-bluetooth -–install pulseaudio-mo
 By https://github.com/gombosg
 
 ## Gentoo
+
+https://packages.gentoo.org/packages/media-sound/pulseaudio-modules-bt
