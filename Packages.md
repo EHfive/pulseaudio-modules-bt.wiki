@@ -57,3 +57,7 @@ By https://github.com/gombosg
 ## Gentoo
 
 https://packages.gentoo.org/packages/media-sound/pulseaudio-modules-bt
+
+## openSUSE
+
+https://github.com/EHfive/pulseaudio-modules-bt/issues/72#issuecomment-569095885
