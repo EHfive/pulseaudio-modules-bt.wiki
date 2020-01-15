@@ -8,7 +8,7 @@ If you got some problems when using precompiled or outdated binaries/packages, s
 
  [pulseaudio-modules-bt-git](https://aur.archlinux.org/packages/pulseaudio-modules-bt-git/)
 
- [fdk-aac-free](https://aur.archlinux.org/packages/fdk-aac-free) alternative library for AAC(-LC) support 
+ [fdk-aac-free](https://aur.archlinux.org/packages/fdk-aac-free) alternative library for (LC-)AAC support 
 
 ### archlinuxcn repo
 https://wiki.archlinux.org/index.php/unofficial_user_repositories#archlinuxcn
