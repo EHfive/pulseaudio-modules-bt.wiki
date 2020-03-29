@@ -49,7 +49,7 @@ pulseaudio -k
 On Fedora Silverblue (rpm-ostree):
 
 ```bash
-rpm-ostree override remove pulseaudio-module-bluetooth -–install pulseaudio-module-bluetooth-freeworld
+rpm-ostree override remove pulseaudio-module-bluetooth --install pulseaudio-module-bluetooth-freeworld
 ```
 
 By https://github.com/gombosg
