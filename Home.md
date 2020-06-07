@@ -69,7 +69,7 @@ WantedBy=bluetooth.target
 |4|Mobile use Quality|48khz, 96khz|330kbps|
 |||44.1khz, 88.2khz|303kbps|
 
-In `LDAC Adaptive Bit Rate (ABR)` mode, `LDAC ABR` library would detect the transmission quality and choosing reasonable LDAC encoding quality profile.
+In `LDAC Adaptive Bit Rate (ABR)` mode, `LDAC ABR` library would detect transmission quality (mostly related with radio environment) and choosing reasonable LDAC encoding quality profile.
 
 (You can find `abrQualityModeID` in [libldac source code](https://android.googlesource.com/platform/external/libldac))
 
