@@ -19,6 +19,8 @@ https://github.com/archlinuxcn/repo/tree/master/archlinuxcn/pulseaudio-modules-b
 
 https://github.com/archlinuxcn/repo/tree/master/archlinuxcn/pulseaudio-modules-bt
 
+By [BruceZhang1993](https://github.com/archlinuxcn/repo/commits?author=BruceZhang1993) & [archlinuxcn](https://github.com/archlinuxcn) community.
+
 ```
 sudo pacman -Sy pulseaudio-modules-bt-git libldac
 
@@ -55,7 +57,7 @@ sudo apt-get install pulseaudio libavcodec58 libldac pulseaudio-modules-bt
 ## Nix
 https://nixos.wiki/wiki/Bluetooth#Enabling_extra_codecs
 
-https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/audio/pulseaudio-modules-bt ( [by adisbladis](https://github.com/EHfive/pulseaudio-modules-bt/issues/3#issuecomment-421677523) )
+https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/audio/pulseaudio-modules-bt (by [adisbladis](https://github.com/EHfive/pulseaudio-modules-bt/issues/3#issuecomment-421677523))
 
 ## Fedora
 
