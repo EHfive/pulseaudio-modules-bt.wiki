@@ -71,5 +71,7 @@ WantedBy=bluetooth.target
 
 In `LDAC Adaptive Bit Rate (ABR)` mode, `LDAC ABR` library would detect the transmission quality and choosing LDAC encode quality as higher as possible.
 
+(You can find `abrQualityModeID` in [libldac source code](https://android.googlesource.com/platform/external/libldac))
+
 ### Are there any plans to upstream this into PulseAudio?
 No. See [#1](https://github.com/EHfive/pulseaudio-modules-bt/issues/1#issuecomment-446947961).
