@@ -17,8 +17,13 @@ https://wiki.archlinux.org/index.php/unofficial_user_repositories#archlinuxcn
 
 https://github.com/archlinuxcn/repo/tree/master/archlinuxcn/pulseaudio-modules-bt-git
 
+https://github.com/archlinuxcn/repo/tree/master/archlinuxcn/pulseaudio-modules-bt
+
 ```
 sudo pacman -Sy pulseaudio-modules-bt-git libldac
+
+# stable release
+sudo pacman -Sy pulseaudio-modules-bt libldac
 ```
 ## Ubuntu 18.04, 18.10, 19.04
 https://launchpad.net/~eh5/+archive/ubuntu/pulseaudio-a2dp
