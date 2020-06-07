@@ -55,16 +55,21 @@ WantedBy=bluetooth.target
 4. Restart ~~bluetooth,~~ pulseaudio (`pulseaudio -k` or `systemctl --user restart pulseaudio`)
 5. Select codec profile in Pulseaudio device/card profiles menu, or, use command `pactl set-card-profile`
 
-### Bitrate of LDAC 
-|abrQualityModeID|LDAC encoding quality ⬇ \| Input PCM frequency ➡|48khz, 96khz|44.1khz, 88.2khz|
+### LDAC Bitrate Table
+|abrQualityModeID|LDAC encoding quality|Input PCM frequency|Bitrate|
 |---:|---|---|---|
-|0|High Quality|990kbps|909kbps|
-|1|Standard Quality|660kbps|606kbps|
-|2|(ABR only)|492kbps|452kbps|
-|3|(ABR only)|396kbps|363kbps|
-|4|Mobile use Quality|330kbps|303kbps|
+|0|High Quality|48khz, 96khz|999kbps|
+|||44.1khz, 88.2khz|909kbps|
+|1|Standard Quality|48khz, 96khz|660kbps|
+|||44.1khz, 88.2khz|606kbps|
+|2|(ABR only)|48khz, 96khz|492kbps|
+|||44.1khz, 88.2khz|452kbps|
+|3|(ABR only)|48khz, 96khz|396kbps|
+|||44.1khz, 88.2khz|363kbps|
+|4|Mobile use Quality|48khz, 96khz|330kbps|
+|||44.1khz, 88.2khz|303kbps|
 
-`LDAC Adaptive Bit Rate (ABR)` mode detect the transmission quality and choosing LDAC encode quality as higher as possible.
+In `LDAC Adaptive Bit Rate (ABR)` mode, `LDAC ABR` library would detect the transmission quality and choosing LDAC encode quality as higher as possible.
 
-### Are there any plans to upstream this into Pulseaudio?
+### Are there any plans to upstream this into PulseAudio?
 No. See [#1](https://github.com/EHfive/pulseaudio-modules-bt/issues/1#issuecomment-446947961).
