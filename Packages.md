@@ -1,4 +1,4 @@
-**Don't forget to restart pulseaudio after installing.**
+**Don't forget to restart pulseaudio after installing if your package manager is not handling it for you.**
 
 If you got some problems when using precompiled binaries/packages, please search exist issues or build binaries/packages from latest sources yourself or contact packagers, before open a new issue here.
 
