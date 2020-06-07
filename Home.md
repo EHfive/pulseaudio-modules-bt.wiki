@@ -24,6 +24,9 @@ Run
 1. Install latest pulseaudio-modules-bt.
 2. Install bluez >= 5.51.
 3. ~~Edit `bluetooth.service`, append `-E` to `/usr/lib/bluetoothd`; Run `systemctl daemon-reload`~~ Step not needed after [bluez 5.52](http://www.bluez.org/release-of-bluez-5-52/)
+
+<details>
+
 ```ini
 # /usr/lib/systemd/system/bluetooth.service
 [Unit]
@@ -46,6 +49,9 @@ ProtectSystem=full
 [Install]
 WantedBy=bluetooth.target
 ```
+
+</details>
+
 4. Restart ~~bluetooth,~~ pulseaudio (`pulseaudio -k` or `systemctl --user restart pulseaudio`)
 5. Select codec profile in Pulseaudio device/card profiles menu, or, use command `pactl set-card-profile`
 
