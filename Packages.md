@@ -1,6 +1,6 @@
 **Don't forget to restart pulseaudio after installing.**
 
-If you got some problems when using precompiled or outdated binaries/packages, search exist issues or build binaries/packages from latest sources yourself or contact packagers, before open a new issue here.
+If you got some problems when using precompiled binaries/packages, please search exist issues or build binaries/packages from latest sources yourself or contact packagers, before open a new issue here.
 
 ## Arch
 ### AUR
@@ -19,7 +19,7 @@ https://github.com/archlinuxcn/repo/tree/master/archlinuxcn/pulseaudio-modules-b
 
 https://github.com/archlinuxcn/repo/tree/master/archlinuxcn/pulseaudio-modules-bt
 
-By [BruceZhang1993](https://github.com/archlinuxcn/repo/commits?author=BruceZhang1993) & [archlinuxcn](https://github.com/archlinuxcn) community.
+By [BruceZhang1993](https://github.com/BruceZhang1993) & [archlinuxcn](https://github.com/archlinuxcn) community.
 
 ```
 sudo pacman -Sy pulseaudio-modules-bt-git libldac
