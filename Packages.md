@@ -27,7 +27,9 @@ sudo pacman -Sy pulseaudio-modules-bt libldac
 ```
 ## Ubuntu
 
-### ppa:berglh/pulseaudio-a2dp (recommended)
+### ppa:berglh/pulseaudio-a2dp
+
+For Ubuntu 19.10, 20.04.
 
 https://launchpad.net/~berglh/+archive/ubuntu/pulseaudio-a2dp (by [berglh](https://github.com/EHfive/pulseaudio-modules-bt/issues/85#issuecomment-624503956))
 
@@ -39,7 +41,9 @@ sudo apt install pulseaudio-modules-bt libldac
 
 ### ppa:eh5/pulseaudio-a2dp
 
-not maintained
+Not maintained.
+
+For Ubuntu 18.04, 18.10, 19.04.
 
 https://launchpad.net/~eh5/+archive/ubuntu/pulseaudio-a2dp
 ```
