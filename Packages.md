@@ -1,3 +1,18 @@
+* [Arch](#arch)
+  * [AUR](#aur)
+  * [archlinuxcn repo](#archlinuxcn-repo)
+* [Ubuntu](#ubuntu)
+  * [ppa:berglh/pulseaudio-a2dp](#ppaberglhpulseaudio-a2dp)
+  * [ppa:eh5/pulseaudio-a2dp](#ppaeh5pulseaudio-a2dp)
+* [Nix](#nix)
+* [Fedora](#fedora)
+* [Gentoo](#gentoo)
+* [openSUSE](#opensuse)
+
+
+***
+
+
 **Don't forget to restart pulseaudio after installing if your package (manager) is not handling it.**
 
 If you got some problems when using precompiled binaries/packages, please search exist issues or build binaries/packages from latest sources yourself or contact packagers, before open a new issue here.
