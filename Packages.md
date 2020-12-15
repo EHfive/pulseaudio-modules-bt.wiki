@@ -19,7 +19,7 @@ If you got some problems when using precompiled binaries/packages, please search
 
 ## Arch
 ### AUR
- [libldac](https://aur.archlinux.org/packages/libldac/)
+ ~~[libldac](https://aur.archlinux.org/packages/libldac/)~~ (avalibale in [extra])
 
  [pulseaudio-modules-bt-git](https://aur.archlinux.org/packages/pulseaudio-modules-bt-git/)
 
